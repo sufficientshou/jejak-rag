@@ -1,0 +1,16 @@
+# PRD / prompt files
+*.prd
+
+# Environment
+.env
+
+# Binary
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build
+/tmp
+/vendor
